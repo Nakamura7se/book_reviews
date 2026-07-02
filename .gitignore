@@ -1,0 +1,15 @@
+# Pythonのキャッシュ
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# uvの仮想環境フォルダ（一番重要！）
+.venv/
+
+# テストカバレッジのデータ
+.coverage
+htmlcov/
+
+# macOS特有のゴミファイル
+.DS_Store
